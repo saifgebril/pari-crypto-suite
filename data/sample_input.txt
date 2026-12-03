@@ -1,0 +1,3 @@
+Placeholder input for the crypto suite.
+The original course project hashed a personal photo; any file works.
+Replace this file, or pass your own file to scripts/generate_hash.sh.
