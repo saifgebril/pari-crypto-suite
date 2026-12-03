@@ -1,2 +1,2 @@
 *.sh text eol=lf
-*.gp text eol=lf
+*.gp text eol=lf linguist-detectable=false
